@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "test": "dotenv -e .env -- vitest",
     "dev": "mastra dev",
     "build": "mastra build",
     "start": "mastra start"
@@ -24,10 +24,13 @@
     "@mastra/memory": "1.0.0-beta.4",
     "@mastra/observability": "1.0.0-beta.4",
     "vite-node": "^5.2.0",
+    "vitest": "^4.0.15",
     "zod": "^4"
   },
   "devDependencies": {
     "@types/node": "^25.0.0",
+    "dotenv": "^17.2.3",
+    "dotenv-cli": "^11.0.0",
     "mastra": "1.0.0-beta.9",
     "typescript": "^5.9.3"
   }

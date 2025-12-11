@@ -1,6 +1,12 @@
 import { createScorer, runEvals } from "@mastra/core/evals";
 import { mastra } from "../../src/mastra";
 
+/**
+ * Created to see if runEvals make "Test Scorer" to show in UI
+ * 
+ * Mastra Studio: Didn't work.
+ * 
+ */
 async function run() {
   const weatherWorkflow = mastra.getWorkflow('weatherWorkflow');
 
